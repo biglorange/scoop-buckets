@@ -9,10 +9,10 @@
             "hash": "0505bece71662cf86682270881717307fbff6446451096a1cbaa366f1f7b47ab"
         }
     },
-    "bin": "MiaoTask.exe",
+    "bin": "MiaoTask/MiaoTask.exe",
     "shortcuts": [
         [
-            "MiaoTask.exe",
+            "MiaoTask/MiaoTask.exe",
             "MiaoTask"
         ]
     ],
