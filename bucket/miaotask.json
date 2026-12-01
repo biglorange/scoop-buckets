@@ -16,6 +16,12 @@
             "MiaoTask"
         ]
     ],
+    "persist": [
+        [
+            "MiaoTask/activities",
+            "activities"
+        ]
+    ],
     "checkver": {
         "url": "https://api.github.com/repos/h0ll0w-AkuZr0guY/MiaoTask/releases/latest",
         "jsonpath": "$.tag_name",
