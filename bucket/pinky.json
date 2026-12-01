@@ -1,12 +1,12 @@
 {
-    "version": "2026.1129.3",
+    "version": "2026.1201.1",
     "description": "Pinky：让 AI 智能体在你知情的情况下使用你的手机（iPhone/Android），带 Windows 桌面端与 MCP 接入",
     "homepage": "https://github.com/DIYgod/pinky",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DIYgod/pinky/releases/download/v2026.1129.3/pinky-2026.1129.3-windows-amd64.zip",
-            "hash": "fccc21ea2e34467727644f701e73e96e8bbfd71c981f49fb3724c04bc8b7c6ae"
+            "url": "https://github.com/DIYgod/pinky/releases/download/v2026.1201.1/pinky-2026.1201.1-windows-amd64.zip",
+            "hash": "1e27a07ea8c964d03c259e494df31c9b859c3a25af21acc95e936ed7fcf8cc81"
         }
     },
     "shortcuts": [
