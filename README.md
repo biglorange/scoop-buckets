@@ -19,6 +19,7 @@ bucket 别名（`my`）可以随意改成自己喜欢的名字。
 | --- | --- | --- |
 | [coolapk-desktop](bucket/coolapk-desktop.json) | 酷安（Coolapk）第三方跨平台桌面客户端 | https://github.com/coolapk-desktop/coolapk-desktop |
 | [pinky](bucket/pinky.json) | 让 AI 智能体在你在场时使用你的手机（iPhone/Android），MCP 桌面端 | https://github.com/DIYgod/pinky |
+| [miaotask](bucket/miaotask.json) | 基于 uiautomator2 + ADB 的本地多设备任务工作台，支持 USB / Wi-Fi、设备并行与离线 OCR | https://github.com/h0ll0w-AkuZr0guY/MiaoTask |
 
 ## 自动更新机制
 

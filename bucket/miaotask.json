@@ -1,0 +1,31 @@
+{
+    "version": "0.2.3",
+    "description": "MiaoTask：基于 uiautomator2 + ADB 的本地多设备任务工作台，优先读取 UI 控件并辅以离线 OCR，提供 Windows 便携版",
+    "homepage": "https://github.com/h0ll0w-AkuZr0guY/MiaoTask",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/h0ll0w-AkuZr0guY/MiaoTask/releases/download/MiaoTask-v0.2.3/MiaoTask-v0.2.3-windows-x64.zip",
+            "hash": "0505bece71662cf86682270881717307fbff6446451096a1cbaa366f1f7b47ab"
+        }
+    },
+    "bin": "MiaoTask.exe",
+    "shortcuts": [
+        [
+            "MiaoTask.exe",
+            "MiaoTask"
+        ]
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/h0ll0w-AkuZr0guY/MiaoTask/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "^MiaoTask-v([\\d.]+)$"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/h0ll0w-AkuZr0guY/MiaoTask/releases/download/MiaoTask-v$version/MiaoTask-v$version-windows-x64.zip"
+            }
+        }
+    }
+}
